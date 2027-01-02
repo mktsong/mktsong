@@ -97,3 +97,7 @@ nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:10px 
 .paper div{grid-column:1/-1;font-size:16px}.paper b{grid-column:2;grid-row:1}.links a{white-space:nowrap}
 }
 @media(min-width:821px){.grid h3{min-height:2.32em}}
+.cv-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+#People .cv-heading h3{padding:0}
+.download{background:var(--ink);color:white;font:600 14px/1.5 Arial;padding:12px 18px;border-radius:5px}
+.download:hover,.download:focus-visible{background:var(--blue);color:white;text-decoration:none}
